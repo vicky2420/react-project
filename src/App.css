@@ -1,0 +1,38 @@
+.navbar {
+  background: #4c5763;
+  height: 80px;
+}
+
+.navbar .nav-border {
+  border: 1px solid rgb(138, 138, 138);
+  display: flex;
+  margin-right: 110px;
+  border-radius: 25px;
+  opacity: 0.8;
+}
+
+.navbar .nav-link {
+  padding: 10px;
+  color: rgb(16, 12, 12);
+  background-color: aliceblue;
+  border-radius: 25px;
+  width: 115px;
+  margin: 7px 20px 7px 20px;
+}
+
+.nav-link:hover {
+  background-color: rgb(212, 219, 225);
+}
+
+Link {
+  text-decoration: none;
+}
+
+.nav-border a {
+  text-decoration: none;
+}
+
+.cart a {
+  text-decoration: none;
+  color: black;
+}
